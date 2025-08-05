@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Online Groceries Shopping System</string>
+
+    <string-array name="product_categories">
+        <item>Cereals</item>
+        <item>Canned Food</item>
+        <item>Beverages</item>
+    </string-array>
+
+    <string-array name="payment_method">
+        <item>COD</item>
+        <item>Online</item>
+    </string-array>
+</resources>
